@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/csc258_pset2.egg-info/PKG-INFO
+src/csc258_pset2.egg-info/SOURCES.txt
+src/csc258_pset2.egg-info/dependency_links.txt
+src/csc258_pset2.egg-info/requires.txt
+src/csc258_pset2.egg-info/top_level.txt
+src/pset2/__init__.py
+src/pset2/count_nucleotides.py
+src/pset2/frequent_words.py
+src/pset2/pattern_count.py
+src/pset2/pattern_index.py
