@@ -1,9 +1,0 @@
-README.md
-pyproject.toml
-src/frequent_words/__init__.py
-src/frequent_words/frequent_words.py
-src/frequent_words/pattern_count.py
-src/frequent_words.egg-info/PKG-INFO
-src/frequent_words.egg-info/SOURCES.txt
-src/frequent_words.egg-info/dependency_links.txt
-src/frequent_words.egg-info/top_level.txt
